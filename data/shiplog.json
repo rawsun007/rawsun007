@@ -1,7 +1,13 @@
 {
  "user": "rawsun007",
- "generated_at": "2026-11-27T23:29:58Z",
+ "generated_at": "2026-11-29T17:56:06Z",
  "entries": [
+  {
+   "kind": "merge",
+   "repo": "conversejs/converse.js",
+   "at": "2026-11-29T12:17:34Z",
+   "text": "docs: fix two stale configuration setting names"
+  },
   {
    "kind": "merge",
    "repo": "k3s-io/kine",
@@ -55,12 +61,6 @@
    "repo": "claude-notch",
    "at": "2026-11-27T02:20:00Z",
    "text": "fix(state): show the Auto-allowed card for rule matches under Auto-Approve"
-  },
-  {
-   "kind": "commit",
-   "repo": "claude-notch",
-   "at": "2026-11-27T02:10:49Z",
-   "text": "chore(windows): 0.45.5, with its changelog"
   }
  ]
 }
