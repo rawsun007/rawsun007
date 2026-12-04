@@ -1,7 +1,13 @@
 {
  "user": "rawsun007",
- "generated_at": "2026-11-30T00:23:43Z",
+ "generated_at": "2026-12-04T04:27:36Z",
  "entries": [
+  {
+   "kind": "merge",
+   "repo": "git-ecosystem/git-credential-manager",
+   "at": "2026-12-03T13:59:35Z",
+   "text": "docs: fix two configuration setting names"
+  },
   {
    "kind": "merge",
    "repo": "cortexproject/cortex",
@@ -55,12 +61,6 @@
    "repo": "claude-notch",
    "at": "2026-11-27T02:22:06Z",
    "text": "chore(windows): 0.45.6, with its changelog"
-  },
-  {
-   "kind": "commit",
-   "repo": "claude-notch",
-   "at": "2026-11-27T02:20:28Z",
-   "text": "fix(state): clear a session's waiting card when it starts a new turn"
   }
  ]
 }
