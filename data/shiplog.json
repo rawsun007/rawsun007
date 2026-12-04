@@ -1,7 +1,13 @@
 {
  "user": "rawsun007",
- "generated_at": "2026-12-04T04:27:36Z",
+ "generated_at": "2026-12-04T14:58:16Z",
  "entries": [
+  {
+   "kind": "merge",
+   "repo": "sosreport/sos",
+   "at": "2026-12-04T14:41:16Z",
+   "text": "[man] Set quiet in the sos.conf example that describes quiet mode"
+  },
   {
    "kind": "merge",
    "repo": "git-ecosystem/git-credential-manager",
@@ -27,12 +33,6 @@
    "text": "Document the credsFile and dataDir NATS endpoint parameters"
   },
   {
-   "kind": "commit",
-   "repo": "claude-notch",
-   "at": "2026-11-27T14:53:50Z",
-   "text": "test(linux): keep the Windows path-folding collision case on Windows"
-  },
-  {
    "kind": "merge",
    "repo": "django-guardian/django-guardian",
    "at": "2026-11-27T12:15:48Z",
@@ -45,22 +45,22 @@
    "text": "FIX(server): Escape the hyphen in the default name patterns"
   },
   {
-   "kind": "release",
-   "repo": "claude-notch",
-   "at": "2026-11-27T07:54:03Z",
-   "text": "released windows-v0.45.6"
+   "kind": "merge",
+   "repo": "ArduPilot/ardupilot",
+   "at": "2026-11-26T22:40:26Z",
+   "text": "AP_Periph: correct two parameter names in the metadata"
   },
   {
-   "kind": "release",
-   "repo": "claude-notch",
-   "at": "2026-11-27T07:43:04Z",
-   "text": "released windows-v0.45.5"
+   "kind": "merge",
+   "repo": "influxdata/telegraf",
+   "at": "2026-11-26T13:46:26Z",
+   "text": "docs(inputs.smartctl): Fix plugin name in sudo example"
   },
   {
-   "kind": "commit",
-   "repo": "claude-notch",
-   "at": "2026-11-27T02:22:06Z",
-   "text": "chore(windows): 0.45.6, with its changelog"
+   "kind": "merge",
+   "repo": "conversejs/converse.js",
+   "at": "2026-11-25T19:31:45Z",
+   "text": "docs: correct four documented configuration defaults"
   }
  ]
 }
