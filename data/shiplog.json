@@ -1,48 +1,48 @@
 {
  "user": "rawsun007",
- "generated_at": "2026-12-05T18:06:15Z",
+ "generated_at": "2026-12-06T17:57:13Z",
  "entries": [
   {
    "kind": "commit",
    "repo": "claude-notch",
-   "at": "2026-12-05T09:19:46Z",
-   "text": "test(linux): read the new version from the tarball in the upgrade test"
+   "at": "2026-12-06T10:05:40Z",
+   "text": "test(windows): make \"its terminal is gone\" true in the reply test"
   },
   {
    "kind": "commit",
    "repo": "claude-notch",
-   "at": "2026-12-05T09:18:38Z",
-   "text": "docs: website with the macOS 0.45.0 changelog"
+   "at": "2026-12-06T10:05:09Z",
+   "text": "test(core): pin the off-Windows half of the Bash-on-Windows test"
   },
   {
    "kind": "commit",
    "repo": "claude-notch",
-   "at": "2026-12-05T09:18:22Z",
-   "text": "docs: What's new for 0.45.0"
-  },
-  {
-   "kind": "commit",
-   "repo": "homebrew-tap",
-   "at": "2026-12-05T09:15:57Z",
-   "text": "Update claudenotch cask to v0.45.0"
+   "at": "2026-12-06T10:04:58Z",
+   "text": "test(core): pin the POSIX dispatch test to POSIX rules"
   },
   {
    "kind": "release",
    "repo": "claude-notch",
-   "at": "2026-12-05T09:07:00Z",
-   "text": "released v0.45.0"
+   "at": "2026-12-06T10:01:22Z",
+   "text": "released windows-v0.45.7"
   },
   {
    "kind": "commit",
    "repo": "claude-notch",
-   "at": "2026-12-05T08:58:38Z",
-   "text": "docs(claude): RingUntilAnswered in the repo map"
+   "at": "2026-12-06T09:49:13Z",
+   "text": "chore(windows): 0.45.7, with its changelog"
   },
   {
    "kind": "commit",
    "repo": "claude-notch",
-   "at": "2026-12-05T08:58:31Z",
-   "text": "feat(settings): Keep ringing until I answer, in Settings > Sounds"
+   "at": "2026-12-06T09:49:07Z",
+   "text": "docs: the repo map notes the notch stepping aside on Windows"
+  },
+  {
+   "kind": "commit",
+   "repo": "claude-notch",
+   "at": "2026-12-06T09:48:54Z",
+   "text": "docs(decisions): why the notch steps aside instead of moving"
   },
   {
    "kind": "merge",
