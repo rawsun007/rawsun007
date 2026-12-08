@@ -1,66 +1,66 @@
 {
  "user": "rawsun007",
- "generated_at": "2026-12-08T04:27:09Z",
+ "generated_at": "2026-12-08T18:40:27Z",
  "entries": [
+  {
+   "kind": "merge",
+   "repo": "influxdata/telegraf",
+   "at": "2026-12-08T12:02:45Z",
+   "text": "docs: Use correct option names"
+  },
+  {
+   "kind": "merge",
+   "repo": "stm32duino/Arduino_Core_STM32",
+   "at": "2026-12-08T09:28:32Z",
+   "text": "docs(timer): sync the HardwareTimer API list with the header"
+  },
+  {
+   "kind": "commit",
+   "repo": "claude-notch",
+   "at": "2026-12-08T07:13:35Z",
+   "text": "site: publish the macOS 0.46.0 changelog"
+  },
+  {
+   "kind": "commit",
+   "repo": "homebrew-tap",
+   "at": "2026-12-08T07:10:51Z",
+   "text": "Update claudenotch cask to v0.46.0"
+  },
+  {
+   "kind": "release",
+   "repo": "claude-notch",
+   "at": "2026-12-08T07:01:56Z",
+   "text": "released v0.46.0"
+  },
+  {
+   "kind": "commit",
+   "repo": "claude-notch",
+   "at": "2026-12-08T06:57:48Z",
+   "text": "docs(about): What's new for 0.46.0"
+  },
+  {
+   "kind": "commit",
+   "repo": "claude-notch",
+   "at": "2026-12-08T05:42:45Z",
+   "text": "docs: the repo map lists the 2.1.339 follow-up files"
+  },
+  {
+   "kind": "commit",
+   "repo": "claude-notch",
+   "at": "2026-12-08T05:42:37Z",
+   "text": "test(core): pin the turn boundary and the interrupted case"
+  },
+  {
+   "kind": "commit",
+   "repo": "claude-notch",
+   "at": "2026-12-08T05:42:37Z",
+   "text": "fix(core): Linux and Windows reply reader stops at the turn boundary"
+  },
   {
    "kind": "merge",
    "repo": "k3s-io/kine",
    "at": "2026-12-07T18:41:01Z",
    "text": "t4: name the real flags in the peer TLS error and S3 docs"
-  },
-  {
-   "kind": "merge",
-   "repo": "stm32duino/Arduino_Core_STM32",
-   "at": "2026-12-07T09:46:40Z",
-   "text": "fix(c0): keep core logs off with the symbols-only debug option, and fix two dead doc links"
-  },
-  {
-   "kind": "commit",
-   "repo": "claude-notch",
-   "at": "2026-12-06T10:05:40Z",
-   "text": "test(windows): make \"its terminal is gone\" true in the reply test"
-  },
-  {
-   "kind": "commit",
-   "repo": "claude-notch",
-   "at": "2026-12-06T10:05:09Z",
-   "text": "test(core): pin the off-Windows half of the Bash-on-Windows test"
-  },
-  {
-   "kind": "commit",
-   "repo": "claude-notch",
-   "at": "2026-12-06T10:04:58Z",
-   "text": "test(core): pin the POSIX dispatch test to POSIX rules"
-  },
-  {
-   "kind": "release",
-   "repo": "claude-notch",
-   "at": "2026-12-06T10:01:22Z",
-   "text": "released windows-v0.45.7"
-  },
-  {
-   "kind": "commit",
-   "repo": "claude-notch",
-   "at": "2026-12-06T09:49:13Z",
-   "text": "chore(windows): 0.45.7, with its changelog"
-  },
-  {
-   "kind": "commit",
-   "repo": "claude-notch",
-   "at": "2026-12-06T09:49:07Z",
-   "text": "docs: the repo map notes the notch stepping aside on Windows"
-  },
-  {
-   "kind": "commit",
-   "repo": "claude-notch",
-   "at": "2026-12-06T09:48:54Z",
-   "text": "docs(decisions): why the notch steps aside instead of moving"
-  },
-  {
-   "kind": "merge",
-   "repo": "cortexproject/cortex",
-   "at": "2026-12-04T20:22:31Z",
-   "text": "docs: drop two removed flags"
   }
  ]
 }
