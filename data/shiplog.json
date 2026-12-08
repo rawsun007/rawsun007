@@ -1,7 +1,13 @@
 {
  "user": "rawsun007",
- "generated_at": "2026-12-07T13:41:37Z",
+ "generated_at": "2026-12-08T04:27:09Z",
  "entries": [
+  {
+   "kind": "merge",
+   "repo": "k3s-io/kine",
+   "at": "2026-12-07T18:41:01Z",
+   "text": "t4: name the real flags in the peer TLS error and S3 docs"
+  },
   {
    "kind": "merge",
    "repo": "stm32duino/Arduino_Core_STM32",
@@ -55,12 +61,6 @@
    "repo": "cortexproject/cortex",
    "at": "2026-12-04T20:22:31Z",
    "text": "docs: drop two removed flags"
-  },
-  {
-   "kind": "merge",
-   "repo": "sosreport/sos",
-   "at": "2026-12-04T14:41:16Z",
-   "text": "[man] Set quiet in the sos.conf example that describes quiet mode"
   }
  ]
 }
