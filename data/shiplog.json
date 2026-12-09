@@ -1,7 +1,19 @@
 {
  "user": "rawsun007",
- "generated_at": "2026-12-08T18:40:27Z",
+ "generated_at": "2026-12-09T21:13:42Z",
  "entries": [
+  {
+   "kind": "merge",
+   "repo": "LibreBooking/librebooking",
+   "at": "2026-12-09T15:16:10Z",
+   "text": "docs: fix three dead links in the install and developer docs"
+  },
+  {
+   "kind": "merge",
+   "repo": "kube-logging/logging-operator",
+   "at": "2026-12-09T10:26:40Z",
+   "text": "docs: fix the ClusterFlow example in the sniffing guide"
+  },
   {
    "kind": "merge",
    "repo": "influxdata/telegraf",
@@ -15,52 +27,40 @@
    "text": "docs(timer): sync the HardwareTimer API list with the header"
   },
   {
-   "kind": "commit",
-   "repo": "claude-notch",
-   "at": "2026-12-08T07:13:35Z",
-   "text": "site: publish the macOS 0.46.0 changelog"
-  },
-  {
-   "kind": "commit",
-   "repo": "homebrew-tap",
-   "at": "2026-12-08T07:10:51Z",
-   "text": "Update claudenotch cask to v0.46.0"
-  },
-  {
-   "kind": "release",
-   "repo": "claude-notch",
-   "at": "2026-12-08T07:01:56Z",
-   "text": "released v0.46.0"
-  },
-  {
-   "kind": "commit",
-   "repo": "claude-notch",
-   "at": "2026-12-08T06:57:48Z",
-   "text": "docs(about): What's new for 0.46.0"
-  },
-  {
-   "kind": "commit",
-   "repo": "claude-notch",
-   "at": "2026-12-08T05:42:45Z",
-   "text": "docs: the repo map lists the 2.1.339 follow-up files"
-  },
-  {
-   "kind": "commit",
-   "repo": "claude-notch",
-   "at": "2026-12-08T05:42:37Z",
-   "text": "test(core): pin the turn boundary and the interrupted case"
-  },
-  {
-   "kind": "commit",
-   "repo": "claude-notch",
-   "at": "2026-12-08T05:42:37Z",
-   "text": "fix(core): Linux and Windows reply reader stops at the turn boundary"
-  },
-  {
    "kind": "merge",
    "repo": "k3s-io/kine",
    "at": "2026-12-07T18:41:01Z",
    "text": "t4: name the real flags in the peer TLS error and S3 docs"
+  },
+  {
+   "kind": "merge",
+   "repo": "stm32duino/Arduino_Core_STM32",
+   "at": "2026-12-07T09:46:40Z",
+   "text": "fix(c0): keep core logs off with the symbols-only debug option, and fix two dead doc links"
+  },
+  {
+   "kind": "merge",
+   "repo": "cortexproject/cortex",
+   "at": "2026-12-04T20:22:31Z",
+   "text": "docs: drop two removed flags"
+  },
+  {
+   "kind": "merge",
+   "repo": "sosreport/sos",
+   "at": "2026-12-04T14:41:16Z",
+   "text": "[man] Set quiet in the sos.conf example that describes quiet mode"
+  },
+  {
+   "kind": "merge",
+   "repo": "git-ecosystem/git-credential-manager",
+   "at": "2026-12-03T13:59:35Z",
+   "text": "docs: fix two configuration setting names"
+  },
+  {
+   "kind": "merge",
+   "repo": "cortexproject/cortex",
+   "at": "2026-11-29T23:12:00Z",
+   "text": "docs: fix two flag names that Cortex rejects"
   }
  ]
 }
