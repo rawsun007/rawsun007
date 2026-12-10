@@ -1,7 +1,19 @@
 {
  "user": "rawsun007",
- "generated_at": "2026-12-09T21:13:42Z",
+ "generated_at": "2026-12-10T09:46:27Z",
  "entries": [
+  {
+   "kind": "merge",
+   "repo": "ceph/ceph-csi",
+   "at": "2026-12-10T07:57:07Z",
+   "text": "doc: list --enable-fencing and --minsnapshotsonimage flags"
+  },
+  {
+   "kind": "merge",
+   "repo": "ruby-git/ruby-git",
+   "at": "2026-12-10T01:18:20Z",
+   "text": "docs: use timed_out? in the README timeout example"
+  },
   {
    "kind": "merge",
    "repo": "LibreBooking/librebooking",
@@ -49,18 +61,6 @@
    "repo": "sosreport/sos",
    "at": "2026-12-04T14:41:16Z",
    "text": "[man] Set quiet in the sos.conf example that describes quiet mode"
-  },
-  {
-   "kind": "merge",
-   "repo": "git-ecosystem/git-credential-manager",
-   "at": "2026-12-03T13:59:35Z",
-   "text": "docs: fix two configuration setting names"
-  },
-  {
-   "kind": "merge",
-   "repo": "cortexproject/cortex",
-   "at": "2026-11-29T23:12:00Z",
-   "text": "docs: fix two flag names that Cortex rejects"
   }
  ]
 }
