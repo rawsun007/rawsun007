@@ -1,7 +1,25 @@
 {
  "user": "rawsun007",
- "generated_at": "2026-12-10T09:46:27Z",
+ "generated_at": "2026-12-11T05:56:23Z",
  "entries": [
+  {
+   "kind": "merge",
+   "repo": "influxdata/telegraf",
+   "at": "2026-12-10T13:36:58Z",
+   "text": "docs(inputs.icinga2): Fix the example output"
+  },
+  {
+   "kind": "merge",
+   "repo": "git-ecosystem/git-credential-manager",
+   "at": "2026-12-10T12:25:43Z",
+   "text": "docs: correct the generic OAuth default user name"
+  },
+  {
+   "kind": "merge",
+   "repo": "sdlpal/sdlpal",
+   "at": "2026-12-10T11:06:24Z",
+   "text": "docs: correct the CD default and list OPUS in sdlpal.cfg.example"
+  },
   {
    "kind": "merge",
    "repo": "ceph/ceph-csi",
@@ -43,24 +61,6 @@
    "repo": "k3s-io/kine",
    "at": "2026-12-07T18:41:01Z",
    "text": "t4: name the real flags in the peer TLS error and S3 docs"
-  },
-  {
-   "kind": "merge",
-   "repo": "stm32duino/Arduino_Core_STM32",
-   "at": "2026-12-07T09:46:40Z",
-   "text": "fix(c0): keep core logs off with the symbols-only debug option, and fix two dead doc links"
-  },
-  {
-   "kind": "merge",
-   "repo": "cortexproject/cortex",
-   "at": "2026-12-04T20:22:31Z",
-   "text": "docs: drop two removed flags"
-  },
-  {
-   "kind": "merge",
-   "repo": "sosreport/sos",
-   "at": "2026-12-04T14:41:16Z",
-   "text": "[man] Set quiet in the sos.conf example that describes quiet mode"
   }
  ]
 }
