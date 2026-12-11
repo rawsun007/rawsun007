@@ -1,66 +1,66 @@
 {
  "user": "rawsun007",
- "generated_at": "2026-12-11T05:56:23Z",
+ "generated_at": "2026-12-11T23:40:01Z",
  "entries": [
   {
    "kind": "merge",
-   "repo": "influxdata/telegraf",
-   "at": "2026-12-10T13:36:58Z",
-   "text": "docs(inputs.icinga2): Fix the example output"
-  },
-  {
-   "kind": "merge",
-   "repo": "git-ecosystem/git-credential-manager",
-   "at": "2026-12-10T12:25:43Z",
-   "text": "docs: correct the generic OAuth default user name"
-  },
-  {
-   "kind": "merge",
-   "repo": "sdlpal/sdlpal",
-   "at": "2026-12-10T11:06:24Z",
-   "text": "docs: correct the CD default and list OPUS in sdlpal.cfg.example"
-  },
-  {
-   "kind": "merge",
-   "repo": "ceph/ceph-csi",
-   "at": "2026-12-10T07:57:07Z",
-   "text": "doc: list --enable-fencing and --minsnapshotsonimage flags"
-  },
-  {
-   "kind": "merge",
-   "repo": "ruby-git/ruby-git",
-   "at": "2026-12-10T01:18:20Z",
-   "text": "docs: use timed_out? in the README timeout example"
-  },
-  {
-   "kind": "merge",
    "repo": "LibreBooking/librebooking",
-   "at": "2026-12-09T15:16:10Z",
-   "text": "docs: fix three dead links in the install and developer docs"
-  },
-  {
-   "kind": "merge",
-   "repo": "kube-logging/logging-operator",
-   "at": "2026-12-09T10:26:40Z",
-   "text": "docs: fix the ClusterFlow example in the sniffing guide"
+   "at": "2026-12-11T16:22:53Z",
+   "text": "docs: use current config key names for passwords and self-registration"
   },
   {
    "kind": "merge",
    "repo": "influxdata/telegraf",
-   "at": "2026-12-08T12:02:45Z",
-   "text": "docs: Use correct option names"
+   "at": "2026-12-11T13:03:31Z",
+   "text": "docs(processors): Fix example metrics"
   },
   {
    "kind": "merge",
-   "repo": "stm32duino/Arduino_Core_STM32",
-   "at": "2026-12-08T09:28:32Z",
-   "text": "docs(timer): sync the HardwareTimer API list with the header"
+   "repo": "foambubble/foam",
+   "at": "2026-12-11T08:42:33Z",
+   "text": "docs: drop the removed foam.orphans.groupBy setting from the Orphans page"
   },
   {
-   "kind": "merge",
-   "repo": "k3s-io/kine",
-   "at": "2026-12-07T18:41:01Z",
-   "text": "t4: name the real flags in the peer TLS error and S3 docs"
+   "kind": "commit",
+   "repo": "claude-notch",
+   "at": "2026-12-11T07:49:14Z",
+   "text": "docs: the repo map says which built-in MCP tools are held, and names the Python twins"
+  },
+  {
+   "kind": "commit",
+   "repo": "claude-notch",
+   "at": "2026-12-11T07:49:02Z",
+   "text": "feat(core): tool, permission and Stop hooks fill a session's model and window"
+  },
+  {
+   "kind": "commit",
+   "repo": "claude-notch",
+   "at": "2026-12-11T07:49:02Z",
+   "text": "feat(core): read the model and context window hooks carry from 2.1.345"
+  },
+  {
+   "kind": "commit",
+   "repo": "claude-notch",
+   "at": "2026-12-11T07:48:12Z",
+   "text": "feat(core): hold built-in MCP tools that run commands on Linux and Windows"
+  },
+  {
+   "kind": "commit",
+   "repo": "claude-notch",
+   "at": "2026-12-11T07:48:12Z",
+   "text": "feat(core): built-in MCP danger rule, the Mac's McpBuiltInDanger in Python"
+  },
+  {
+   "kind": "commit",
+   "repo": "claude-notch",
+   "at": "2026-12-11T07:47:28Z",
+   "text": "fix(mcp): hold built-in MCP tools that run commands or delete, not every click"
+  },
+  {
+   "kind": "commit",
+   "repo": "claude-notch",
+   "at": "2026-12-11T07:46:31Z",
+   "text": "fix(hooks): trim a hook's model name before capping it"
   }
  ]
 }
