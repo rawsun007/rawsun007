@@ -1,6 +1,6 @@
 {
  "user": "rawsun007",
- "generated_at": "2026-12-11T23:40:01Z",
+ "generated_at": "2026-12-12T14:53:09Z",
  "entries": [
   {
    "kind": "merge",
@@ -21,46 +21,46 @@
    "text": "docs: drop the removed foam.orphans.groupBy setting from the Orphans page"
   },
   {
-   "kind": "commit",
-   "repo": "claude-notch",
-   "at": "2026-12-11T07:49:14Z",
-   "text": "docs: the repo map says which built-in MCP tools are held, and names the Python twins"
+   "kind": "merge",
+   "repo": "influxdata/telegraf",
+   "at": "2026-12-10T13:36:58Z",
+   "text": "docs(inputs.icinga2): Fix the example output"
   },
   {
-   "kind": "commit",
-   "repo": "claude-notch",
-   "at": "2026-12-11T07:49:02Z",
-   "text": "feat(core): tool, permission and Stop hooks fill a session's model and window"
+   "kind": "merge",
+   "repo": "git-ecosystem/git-credential-manager",
+   "at": "2026-12-10T12:25:43Z",
+   "text": "docs: correct the generic OAuth default user name"
   },
   {
-   "kind": "commit",
-   "repo": "claude-notch",
-   "at": "2026-12-11T07:49:02Z",
-   "text": "feat(core): read the model and context window hooks carry from 2.1.345"
+   "kind": "merge",
+   "repo": "sdlpal/sdlpal",
+   "at": "2026-12-10T11:06:24Z",
+   "text": "docs: correct the CD default and list OPUS in sdlpal.cfg.example"
   },
   {
-   "kind": "commit",
-   "repo": "claude-notch",
-   "at": "2026-12-11T07:48:12Z",
-   "text": "feat(core): hold built-in MCP tools that run commands on Linux and Windows"
+   "kind": "merge",
+   "repo": "ceph/ceph-csi",
+   "at": "2026-12-10T07:57:07Z",
+   "text": "doc: list --enable-fencing and --minsnapshotsonimage flags"
   },
   {
-   "kind": "commit",
-   "repo": "claude-notch",
-   "at": "2026-12-11T07:48:12Z",
-   "text": "feat(core): built-in MCP danger rule, the Mac's McpBuiltInDanger in Python"
+   "kind": "merge",
+   "repo": "ruby-git/ruby-git",
+   "at": "2026-12-10T01:18:20Z",
+   "text": "docs: use timed_out? in the README timeout example"
   },
   {
-   "kind": "commit",
-   "repo": "claude-notch",
-   "at": "2026-12-11T07:47:28Z",
-   "text": "fix(mcp): hold built-in MCP tools that run commands or delete, not every click"
+   "kind": "merge",
+   "repo": "LibreBooking/librebooking",
+   "at": "2026-12-09T15:16:10Z",
+   "text": "docs: fix three dead links in the install and developer docs"
   },
   {
-   "kind": "commit",
-   "repo": "claude-notch",
-   "at": "2026-12-11T07:46:31Z",
-   "text": "fix(hooks): trim a hook's model name before capping it"
+   "kind": "merge",
+   "repo": "kube-logging/logging-operator",
+   "at": "2026-12-09T10:26:40Z",
+   "text": "docs: fix the ClusterFlow example in the sniffing guide"
   }
  ]
 }
