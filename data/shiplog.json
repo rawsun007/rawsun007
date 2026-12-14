@@ -1,7 +1,13 @@
 {
  "user": "rawsun007",
- "generated_at": "2026-12-12T14:53:09Z",
+ "generated_at": "2026-12-14T14:21:47Z",
  "entries": [
+  {
+   "kind": "merge",
+   "repo": "influxdata/telegraf",
+   "at": "2026-12-14T14:14:12Z",
+   "text": "docs(parsers): Fix example outputs in the csv, json and dropwizard READMEs"
+  },
   {
    "kind": "merge",
    "repo": "LibreBooking/librebooking",
@@ -55,12 +61,6 @@
    "repo": "LibreBooking/librebooking",
    "at": "2026-12-09T15:16:10Z",
    "text": "docs: fix three dead links in the install and developer docs"
-  },
-  {
-   "kind": "merge",
-   "repo": "kube-logging/logging-operator",
-   "at": "2026-12-09T10:26:40Z",
-   "text": "docs: fix the ClusterFlow example in the sniffing guide"
   }
  ]
 }
