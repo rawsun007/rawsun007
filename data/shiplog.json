@@ -1,66 +1,12 @@
 {
  "user": "rawsun007",
- "generated_at": "2026-12-16T05:59:03Z",
+ "generated_at": "2026-12-16T17:21:13Z",
  "entries": [
   {
-   "kind": "merge",
-   "repo": "dgunning/edgartools",
-   "at": "2026-12-15T20:12:56Z",
-   "text": "fix(dates): apply the early-January fiscal year rule only to December years"
-  },
-  {
-   "kind": "merge",
-   "repo": "stm32duino/Arduino_Core_STM32",
-   "at": "2026-12-15T14:11:59Z",
-   "text": "fix(cmake): pass CORE_CALLBACK and HAL modules as definitions"
-  },
-  {
-   "kind": "merge",
-   "repo": "foambubble/foam",
-   "at": "2026-12-15T10:12:02Z",
-   "text": "fix(core): resolve FOAM_DATE_SECONDS_UNIX to whole seconds"
-  },
-  {
-   "kind": "merge",
-   "repo": "speced/respec",
-   "at": "2026-12-15T05:46:57Z",
-   "text": "fix(core/link-to-dfn): treat a data-cite of just the shortName as self citing"
-  },
-  {
-   "kind": "merge",
-   "repo": "foambubble/foam",
-   "at": "2026-12-14T17:53:37Z",
-   "text": "docs(cli): document note create --trust and fix the foam grep link"
-  },
-  {
-   "kind": "merge",
-   "repo": "sosreport/sos",
-   "at": "2026-12-14T14:49:26Z",
-   "text": "[docs] Use current plugin APIs in the plugin options examples"
-  },
-  {
-   "kind": "merge",
-   "repo": "influxdata/telegraf",
-   "at": "2026-12-14T14:14:12Z",
-   "text": "docs(parsers): Fix example outputs in the csv, json and dropwizard READMEs"
-  },
-  {
-   "kind": "merge",
-   "repo": "LibreBooking/librebooking",
-   "at": "2026-12-11T16:22:53Z",
-   "text": "docs: use current config key names for passwords and self-registration"
-  },
-  {
-   "kind": "merge",
-   "repo": "influxdata/telegraf",
-   "at": "2026-12-11T13:03:31Z",
-   "text": "docs(processors): Fix example metrics"
-  },
-  {
-   "kind": "merge",
-   "repo": "foambubble/foam",
-   "at": "2026-12-11T08:42:33Z",
-   "text": "docs: drop the removed foam.orphans.groupBy setting from the Orphans page"
+   "kind": "commit",
+   "repo": "rawsun007",
+   "at": "2026-08-23T05:41:02Z",
+   "text": "fix: the profile refresh no longer counts as my own work"
   }
  ]
 }
