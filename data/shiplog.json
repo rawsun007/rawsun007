@@ -1,7 +1,19 @@
 {
  "user": "rawsun007",
- "generated_at": "2026-12-15T12:03:19Z",
+ "generated_at": "2026-12-16T05:59:03Z",
  "entries": [
+  {
+   "kind": "merge",
+   "repo": "dgunning/edgartools",
+   "at": "2026-12-15T20:12:56Z",
+   "text": "fix(dates): apply the early-January fiscal year rule only to December years"
+  },
+  {
+   "kind": "merge",
+   "repo": "stm32duino/Arduino_Core_STM32",
+   "at": "2026-12-15T14:11:59Z",
+   "text": "fix(cmake): pass CORE_CALLBACK and HAL modules as definitions"
+  },
   {
    "kind": "merge",
    "repo": "foambubble/foam",
@@ -49,18 +61,6 @@
    "repo": "foambubble/foam",
    "at": "2026-12-11T08:42:33Z",
    "text": "docs: drop the removed foam.orphans.groupBy setting from the Orphans page"
-  },
-  {
-   "kind": "merge",
-   "repo": "influxdata/telegraf",
-   "at": "2026-12-10T13:36:58Z",
-   "text": "docs(inputs.icinga2): Fix the example output"
-  },
-  {
-   "kind": "merge",
-   "repo": "git-ecosystem/git-credential-manager",
-   "at": "2026-12-10T12:25:43Z",
-   "text": "docs: correct the generic OAuth default user name"
   }
  ]
 }
