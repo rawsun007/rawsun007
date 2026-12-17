@@ -1,12 +1,66 @@
 {
  "user": "rawsun007",
- "generated_at": "2026-12-16T17:21:13Z",
+ "generated_at": "2026-12-17T00:14:43Z",
  "entries": [
   {
-   "kind": "commit",
-   "repo": "rawsun007",
-   "at": "2026-08-23T05:41:02Z",
-   "text": "fix: the profile refresh no longer counts as my own work"
+   "kind": "merge",
+   "repo": "FinancePy-Org/FinancePy",
+   "at": "2026-12-16T15:07:18Z",
+   "text": "Apply Japan's pre-2007 holiday rules in the JAPAN calendar"
+  },
+  {
+   "kind": "merge",
+   "repo": "foambubble/foam",
+   "at": "2026-12-16T11:30:37Z",
+   "text": "fix(core): keep quoted text and time tokens when converting dateformat masks"
+  },
+  {
+   "kind": "merge",
+   "repo": "irontec/sngrep",
+   "at": "2026-12-16T08:29:21Z",
+   "text": "keybinding: fix key counts when unbinding keys"
+  },
+  {
+   "kind": "merge",
+   "repo": "dgunning/edgartools",
+   "at": "2026-12-15T20:12:56Z",
+   "text": "fix(dates): apply the early-January fiscal year rule only to December years"
+  },
+  {
+   "kind": "merge",
+   "repo": "stm32duino/Arduino_Core_STM32",
+   "at": "2026-12-15T14:11:59Z",
+   "text": "fix(cmake): pass CORE_CALLBACK and HAL modules as definitions"
+  },
+  {
+   "kind": "merge",
+   "repo": "foambubble/foam",
+   "at": "2026-12-15T10:12:02Z",
+   "text": "fix(core): resolve FOAM_DATE_SECONDS_UNIX to whole seconds"
+  },
+  {
+   "kind": "merge",
+   "repo": "speced/respec",
+   "at": "2026-12-15T05:46:57Z",
+   "text": "fix(core/link-to-dfn): treat a data-cite of just the shortName as self citing"
+  },
+  {
+   "kind": "merge",
+   "repo": "foambubble/foam",
+   "at": "2026-12-14T17:53:37Z",
+   "text": "docs(cli): document note create --trust and fix the foam grep link"
+  },
+  {
+   "kind": "merge",
+   "repo": "sosreport/sos",
+   "at": "2026-12-14T14:49:26Z",
+   "text": "[docs] Use current plugin APIs in the plugin options examples"
+  },
+  {
+   "kind": "merge",
+   "repo": "influxdata/telegraf",
+   "at": "2026-12-14T14:14:12Z",
+   "text": "docs(parsers): Fix example outputs in the csv, json and dropwizard READMEs"
   }
  ]
 }
