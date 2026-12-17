@@ -1,7 +1,19 @@
 {
  "user": "rawsun007",
- "generated_at": "2026-12-17T00:14:43Z",
+ "generated_at": "2026-12-17T06:07:01Z",
  "entries": [
+  {
+   "kind": "merge",
+   "repo": "ImranR98/Obtainium",
+   "at": "2026-12-17T04:12:32Z",
+   "text": "Update renamed and removed names in the developer guide"
+  },
+  {
+   "kind": "merge",
+   "repo": "dgunning/edgartools",
+   "at": "2026-12-17T02:46:17Z",
+   "text": "refactor(dates): fold the early-January rule into the next-month rule"
+  },
   {
    "kind": "merge",
    "repo": "FinancePy-Org/FinancePy",
@@ -49,18 +61,6 @@
    "repo": "foambubble/foam",
    "at": "2026-12-14T17:53:37Z",
    "text": "docs(cli): document note create --trust and fix the foam grep link"
-  },
-  {
-   "kind": "merge",
-   "repo": "sosreport/sos",
-   "at": "2026-12-14T14:49:26Z",
-   "text": "[docs] Use current plugin APIs in the plugin options examples"
-  },
-  {
-   "kind": "merge",
-   "repo": "influxdata/telegraf",
-   "at": "2026-12-14T14:14:12Z",
-   "text": "docs(parsers): Fix example outputs in the csv, json and dropwizard READMEs"
   }
  ]
 }
