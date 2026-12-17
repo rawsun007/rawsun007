@@ -1,7 +1,13 @@
 {
  "user": "rawsun007",
- "generated_at": "2026-12-17T06:07:01Z",
+ "generated_at": "2026-12-17T19:46:27Z",
  "entries": [
+  {
+   "kind": "merge",
+   "repo": "FinancePy-Org/FinancePy",
+   "at": "2026-12-17T15:44:10Z",
+   "text": "Apply Sweden's pre-2005 holidays in the Sweden calendar"
+  },
   {
    "kind": "merge",
    "repo": "ImranR98/Obtainium",
@@ -55,12 +61,6 @@
    "repo": "speced/respec",
    "at": "2026-12-15T05:46:57Z",
    "text": "fix(core/link-to-dfn): treat a data-cite of just the shortName as self citing"
-  },
-  {
-   "kind": "merge",
-   "repo": "foambubble/foam",
-   "at": "2026-12-14T17:53:37Z",
-   "text": "docs(cli): document note create --trust and fix the foam grep link"
   }
  ]
 }
