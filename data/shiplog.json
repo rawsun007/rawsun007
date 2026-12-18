@@ -1,7 +1,19 @@
 {
  "user": "rawsun007",
- "generated_at": "2026-12-17T19:46:27Z",
+ "generated_at": "2026-12-18T00:42:39Z",
  "entries": [
+  {
+   "kind": "merge",
+   "repo": "nextcloud/all-in-one",
+   "at": "2026-12-17T22:23:02Z",
+   "text": "docs: fix three links to renamed sections"
+  },
+  {
+   "kind": "merge",
+   "repo": "PX4/PX4-Autopilot",
+   "at": "2026-12-17T22:10:45Z",
+   "text": "docs(estimation): drop the removed px4_fmu-v2_lpe build target"
+  },
   {
    "kind": "merge",
    "repo": "FinancePy-Org/FinancePy",
@@ -49,18 +61,6 @@
    "repo": "stm32duino/Arduino_Core_STM32",
    "at": "2026-12-15T14:11:59Z",
    "text": "fix(cmake): pass CORE_CALLBACK and HAL modules as definitions"
-  },
-  {
-   "kind": "merge",
-   "repo": "foambubble/foam",
-   "at": "2026-12-15T10:12:02Z",
-   "text": "fix(core): resolve FOAM_DATE_SECONDS_UNIX to whole seconds"
-  },
-  {
-   "kind": "merge",
-   "repo": "speced/respec",
-   "at": "2026-12-15T05:46:57Z",
-   "text": "fix(core/link-to-dfn): treat a data-cite of just the shortName as self citing"
   }
  ]
 }
