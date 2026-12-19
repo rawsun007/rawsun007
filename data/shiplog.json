@@ -1,7 +1,13 @@
 {
  "user": "rawsun007",
- "generated_at": "2026-12-18T09:46:10Z",
+ "generated_at": "2026-12-19T05:22:59Z",
  "entries": [
+  {
+   "kind": "merge",
+   "repo": "padrino/padrino-framework",
+   "at": "2026-12-19T04:27:44Z",
+   "text": "Return \"half a minute\" from distance_of_time_in_words instead of raising"
+  },
   {
    "kind": "merge",
    "repo": "FinancePy-Org/FinancePy",
@@ -55,12 +61,6 @@
    "repo": "irontec/sngrep",
    "at": "2026-12-16T08:29:21Z",
    "text": "keybinding: fix key counts when unbinding keys"
-  },
-  {
-   "kind": "merge",
-   "repo": "dgunning/edgartools",
-   "at": "2026-12-15T20:12:56Z",
-   "text": "fix(dates): apply the early-January fiscal year rule only to December years"
   }
  ]
 }
