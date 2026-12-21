@@ -1,7 +1,19 @@
 {
  "user": "rawsun007",
- "generated_at": "2026-12-21T10:46:26Z",
+ "generated_at": "2026-12-21T21:07:26Z",
  "entries": [
+  {
+   "kind": "merge",
+   "repo": "tvheadend/tvheadend",
+   "at": "2026-12-21T16:22:19Z",
+   "text": "man: document the missing command-line options"
+  },
+  {
+   "kind": "merge",
+   "repo": "dathere/qsv",
+   "at": "2026-12-21T13:51:33Z",
+   "text": "docs(stats): exact quartiles use Wikipedia's Method 1, not Method 3"
+  },
   {
    "kind": "merge",
    "repo": "commitizen-tools/commitizen",
@@ -49,18 +61,6 @@
    "repo": "dgunning/edgartools",
    "at": "2026-12-17T02:46:17Z",
    "text": "refactor(dates): fold the early-January rule into the next-month rule"
-  },
-  {
-   "kind": "merge",
-   "repo": "FinancePy-Org/FinancePy",
-   "at": "2026-12-16T15:07:18Z",
-   "text": "Apply Japan's pre-2007 holiday rules in the JAPAN calendar"
-  },
-  {
-   "kind": "merge",
-   "repo": "foambubble/foam",
-   "at": "2026-12-16T11:30:37Z",
-   "text": "fix(core): keep quoted text and time tokens when converting dateformat masks"
   }
  ]
 }
