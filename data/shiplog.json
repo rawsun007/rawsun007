@@ -1,48 +1,12 @@
 {
  "user": "rawsun007",
- "generated_at": "2026-12-19T19:08:50Z",
+ "generated_at": "2026-12-21T10:46:26Z",
  "entries": [
   {
-   "kind": "commit",
-   "repo": "metastrip",
-   "at": "2026-12-19T14:16:38Z",
-   "text": "docs(blog): explain how a re-saved PDF keeps every version"
-  },
-  {
-   "kind": "commit",
-   "repo": "metastrip",
-   "at": "2026-12-19T14:16:30Z",
-   "text": "docs(faq): name the MIT license in the open-source answer"
-  },
-  {
-   "kind": "commit",
-   "repo": "metastrip",
-   "at": "2026-12-19T14:16:30Z",
-   "text": "docs(changelog): note the MIT license in v1.2.4"
-  },
-  {
-   "kind": "commit",
-   "repo": "metastrip",
-   "at": "2026-12-19T09:28:05Z",
-   "text": "docs: license MetaStrip under MIT"
-  },
-  {
-   "kind": "commit",
-   "repo": "metastrip",
-   "at": "2026-12-19T09:27:06Z",
-   "text": "docs(contributing): the suite has grown past 300 checks"
-  },
-  {
-   "kind": "commit",
-   "repo": "metastrip",
-   "at": "2026-12-19T09:27:02Z",
-   "text": "release: v1.2.4"
-  },
-  {
-   "kind": "commit",
-   "repo": "metastrip",
-   "at": "2026-12-19T09:26:40Z",
-   "text": "chore: new cache stamps for 1.2.4, so returning visitors get the fixed bundle"
+   "kind": "merge",
+   "repo": "commitizen-tools/commitizen",
+   "at": "2026-12-21T07:32:51Z",
+   "text": "fix(changelog): list BREAKING-CHANGE footers as breaking changes"
   },
   {
    "kind": "merge",
@@ -61,6 +25,42 @@
    "repo": "nextcloud/all-in-one",
    "at": "2026-12-17T22:23:02Z",
    "text": "docs: fix three links to renamed sections"
+  },
+  {
+   "kind": "merge",
+   "repo": "PX4/PX4-Autopilot",
+   "at": "2026-12-17T22:10:45Z",
+   "text": "docs(estimation): drop the removed px4_fmu-v2_lpe build target"
+  },
+  {
+   "kind": "merge",
+   "repo": "FinancePy-Org/FinancePy",
+   "at": "2026-12-17T15:44:10Z",
+   "text": "Apply Sweden's pre-2005 holidays in the Sweden calendar"
+  },
+  {
+   "kind": "merge",
+   "repo": "ImranR98/Obtainium",
+   "at": "2026-12-17T04:12:32Z",
+   "text": "Update renamed and removed names in the developer guide"
+  },
+  {
+   "kind": "merge",
+   "repo": "dgunning/edgartools",
+   "at": "2026-12-17T02:46:17Z",
+   "text": "refactor(dates): fold the early-January rule into the next-month rule"
+  },
+  {
+   "kind": "merge",
+   "repo": "FinancePy-Org/FinancePy",
+   "at": "2026-12-16T15:07:18Z",
+   "text": "Apply Japan's pre-2007 holiday rules in the JAPAN calendar"
+  },
+  {
+   "kind": "merge",
+   "repo": "foambubble/foam",
+   "at": "2026-12-16T11:30:37Z",
+   "text": "fix(core): keep quoted text and time tokens when converting dateformat masks"
   }
  ]
 }
