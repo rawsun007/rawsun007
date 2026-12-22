@@ -1,7 +1,49 @@
 {
  "user": "rawsun007",
- "generated_at": "2026-12-21T21:07:26Z",
+ "generated_at": "2026-12-22T10:23:57Z",
  "entries": [
+  {
+   "kind": "commit",
+   "repo": "claude-notch",
+   "at": "2026-12-22T05:45:42Z",
+   "text": "site: publish the 0.47.0 changelog"
+  },
+  {
+   "kind": "commit",
+   "repo": "homebrew-tap",
+   "at": "2026-12-22T05:45:21Z",
+   "text": "Update claudenotch cask to v0.47.0"
+  },
+  {
+   "kind": "release",
+   "repo": "claude-notch",
+   "at": "2026-12-22T05:30:05Z",
+   "text": "released v0.47.0"
+  },
+  {
+   "kind": "commit",
+   "repo": "claude-notch",
+   "at": "2026-12-22T05:26:01Z",
+   "text": "chore(linux): 0.47.0, to ship with the Mac release"
+  },
+  {
+   "kind": "commit",
+   "repo": "claude-notch",
+   "at": "2026-12-22T05:26:01Z",
+   "text": "docs(about): What's new for 0.47.0"
+  },
+  {
+   "kind": "commit",
+   "repo": "claude-notch",
+   "at": "2026-12-22T04:39:55Z",
+   "text": "docs: the repo map covers the delete targets"
+  },
+  {
+   "kind": "commit",
+   "repo": "claude-notch",
+   "at": "2026-12-22T04:39:55Z",
+   "text": "docs: the repo map covers where the effort level comes from"
+  },
   {
    "kind": "merge",
    "repo": "tvheadend/tvheadend",
@@ -19,48 +61,6 @@
    "repo": "commitizen-tools/commitizen",
    "at": "2026-12-21T07:32:51Z",
    "text": "fix(changelog): list BREAKING-CHANGE footers as breaking changes"
-  },
-  {
-   "kind": "merge",
-   "repo": "padrino/padrino-framework",
-   "at": "2026-12-19T04:27:44Z",
-   "text": "Return \"half a minute\" from distance_of_time_in_words instead of raising"
-  },
-  {
-   "kind": "merge",
-   "repo": "FinancePy-Org/FinancePy",
-   "at": "2026-12-18T09:45:58Z",
-   "text": "Add 2025 to the Hong Kong holiday table"
-  },
-  {
-   "kind": "merge",
-   "repo": "nextcloud/all-in-one",
-   "at": "2026-12-17T22:23:02Z",
-   "text": "docs: fix three links to renamed sections"
-  },
-  {
-   "kind": "merge",
-   "repo": "PX4/PX4-Autopilot",
-   "at": "2026-12-17T22:10:45Z",
-   "text": "docs(estimation): drop the removed px4_fmu-v2_lpe build target"
-  },
-  {
-   "kind": "merge",
-   "repo": "FinancePy-Org/FinancePy",
-   "at": "2026-12-17T15:44:10Z",
-   "text": "Apply Sweden's pre-2005 holidays in the Sweden calendar"
-  },
-  {
-   "kind": "merge",
-   "repo": "ImranR98/Obtainium",
-   "at": "2026-12-17T04:12:32Z",
-   "text": "Update renamed and removed names in the developer guide"
-  },
-  {
-   "kind": "merge",
-   "repo": "dgunning/edgartools",
-   "at": "2026-12-17T02:46:17Z",
-   "text": "refactor(dates): fold the early-January rule into the next-month rule"
   }
  ]
 }
