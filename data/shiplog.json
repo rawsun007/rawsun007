@@ -1,7 +1,19 @@
 {
  "user": "rawsun007",
- "generated_at": "2026-12-22T10:23:57Z",
+ "generated_at": "2026-12-22T19:24:10Z",
  "entries": [
+  {
+   "kind": "merge",
+   "repo": "padrino/padrino-framework",
+   "at": "2026-12-22T15:10:36Z",
+   "text": "Round distance_of_time_in_words to the nearest minute"
+  },
+  {
+   "kind": "merge",
+   "repo": "Redocly/redocly-cli",
+   "at": "2026-12-22T13:26:56Z",
+   "text": "docs: document command options that the reference pages leave out"
+  },
   {
    "kind": "commit",
    "repo": "claude-notch",
@@ -49,18 +61,6 @@
    "repo": "tvheadend/tvheadend",
    "at": "2026-12-21T16:22:19Z",
    "text": "man: document the missing command-line options"
-  },
-  {
-   "kind": "merge",
-   "repo": "dathere/qsv",
-   "at": "2026-12-21T13:51:33Z",
-   "text": "docs(stats): exact quartiles use Wikipedia's Method 1, not Method 3"
-  },
-  {
-   "kind": "merge",
-   "repo": "commitizen-tools/commitizen",
-   "at": "2026-12-21T07:32:51Z",
-   "text": "fix(changelog): list BREAKING-CHANGE footers as breaking changes"
   }
  ]
 }
