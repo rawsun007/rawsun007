@@ -1,7 +1,13 @@
 {
  "user": "rawsun007",
- "generated_at": "2026-12-23T10:18:02Z",
+ "generated_at": "2026-12-23T19:04:18Z",
  "entries": [
+  {
+   "kind": "merge",
+   "repo": "FinancePy-Org/FinancePy",
+   "at": "2026-12-23T14:39:12Z",
+   "text": "Price pay-at-hit one-touch options when both rates are negative"
+  },
   {
    "kind": "merge",
    "repo": "Kozea/Radicale",
@@ -55,12 +61,6 @@
    "repo": "nextcloud/all-in-one",
    "at": "2026-12-17T22:23:02Z",
    "text": "docs: fix three links to renamed sections"
-  },
-  {
-   "kind": "merge",
-   "repo": "PX4/PX4-Autopilot",
-   "at": "2026-12-17T22:10:45Z",
-   "text": "docs(estimation): drop the removed px4_fmu-v2_lpe build target"
   }
  ]
 }
