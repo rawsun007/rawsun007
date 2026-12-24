@@ -1,7 +1,13 @@
 {
  "user": "rawsun007",
- "generated_at": "2026-12-23T19:04:18Z",
+ "generated_at": "2026-12-24T01:31:28Z",
  "entries": [
+  {
+   "kind": "merge",
+   "repo": "go-gitea/gitea",
+   "at": "2026-12-24T00:43:15Z",
+   "text": "fix(cmd): name the admin user create command in the migrate help"
+  },
   {
    "kind": "merge",
    "repo": "FinancePy-Org/FinancePy",
@@ -55,12 +61,6 @@
    "repo": "FinancePy-Org/FinancePy",
    "at": "2026-12-18T09:45:58Z",
    "text": "Add 2025 to the Hong Kong holiday table"
-  },
-  {
-   "kind": "merge",
-   "repo": "nextcloud/all-in-one",
-   "at": "2026-12-17T22:23:02Z",
-   "text": "docs: fix three links to renamed sections"
   }
  ]
 }
