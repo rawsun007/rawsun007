@@ -1,7 +1,25 @@
 {
  "user": "rawsun007",
- "generated_at": "2026-12-24T01:31:28Z",
+ "generated_at": "2026-12-24T10:34:16Z",
  "entries": [
+  {
+   "kind": "merge",
+   "repo": "itchyny/gojq",
+   "at": "2026-12-24T07:36:04Z",
+   "text": "fix delpaths function to report an error without panic after deleting other paths"
+  },
+  {
+   "kind": "merge",
+   "repo": "rhaiscript/rhai",
+   "at": "2026-12-24T04:09:49Z",
+   "text": "Return an empty string when subtracting from an empty string"
+  },
+  {
+   "kind": "merge",
+   "repo": "dathere/qsv",
+   "at": "2026-12-24T02:57:10Z",
+   "text": "fix(split): don't seek past the last record with --chunks on an indexed CSV"
+  },
   {
    "kind": "merge",
    "repo": "go-gitea/gitea",
@@ -43,24 +61,6 @@
    "repo": "dathere/qsv",
    "at": "2026-12-21T13:51:33Z",
    "text": "docs(stats): exact quartiles use Wikipedia's Method 1, not Method 3"
-  },
-  {
-   "kind": "merge",
-   "repo": "commitizen-tools/commitizen",
-   "at": "2026-12-21T07:32:51Z",
-   "text": "fix(changelog): list BREAKING-CHANGE footers as breaking changes"
-  },
-  {
-   "kind": "merge",
-   "repo": "padrino/padrino-framework",
-   "at": "2026-12-19T04:27:44Z",
-   "text": "Return \"half a minute\" from distance_of_time_in_words instead of raising"
-  },
-  {
-   "kind": "merge",
-   "repo": "FinancePy-Org/FinancePy",
-   "at": "2026-12-18T09:45:58Z",
-   "text": "Add 2025 to the Hong Kong holiday table"
   }
  ]
 }
