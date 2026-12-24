@@ -1,7 +1,19 @@
 {
  "user": "rawsun007",
- "generated_at": "2026-12-24T10:34:16Z",
+ "generated_at": "2026-12-24T18:51:47Z",
  "entries": [
+  {
+   "kind": "merge",
+   "repo": "Kozea/Radicale",
+   "at": "2026-12-24T17:12:58Z",
+   "text": "item/filter: fix time ranges of all-day recurrences and alarm offsets"
+  },
+  {
+   "kind": "merge",
+   "repo": "rsyslog/rsyslog",
+   "at": "2026-12-24T11:49:34Z",
+   "text": "doc: use parameter names ommail and mmaitag accept"
+  },
   {
    "kind": "merge",
    "repo": "itchyny/gojq",
@@ -49,18 +61,6 @@
    "repo": "Redocly/redocly-cli",
    "at": "2026-12-22T13:26:56Z",
    "text": "docs: document command options that the reference pages leave out"
-  },
-  {
-   "kind": "merge",
-   "repo": "tvheadend/tvheadend",
-   "at": "2026-12-21T16:22:19Z",
-   "text": "man: document the missing command-line options"
-  },
-  {
-   "kind": "merge",
-   "repo": "dathere/qsv",
-   "at": "2026-12-21T13:51:33Z",
-   "text": "docs(stats): exact quartiles use Wikipedia's Method 1, not Method 3"
   }
  ]
 }
