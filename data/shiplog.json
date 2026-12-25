@@ -1,7 +1,49 @@
 {
  "user": "rawsun007",
- "generated_at": "2026-12-24T18:51:47Z",
+ "generated_at": "2026-12-25T18:46:20Z",
  "entries": [
+  {
+   "kind": "commit",
+   "repo": "claude-notch",
+   "at": "2026-12-25T13:41:41Z",
+   "text": "site: publish the Windows 0.47.1 changelog"
+  },
+  {
+   "kind": "release",
+   "repo": "claude-notch",
+   "at": "2026-12-25T13:39:44Z",
+   "text": "released windows-v0.47.1"
+  },
+  {
+   "kind": "commit",
+   "repo": "claude-notch",
+   "at": "2026-12-25T13:37:01Z",
+   "text": "docs(windows): the install link gives 0.47.1"
+  },
+  {
+   "kind": "commit",
+   "repo": "claude-notch",
+   "at": "2026-12-25T13:37:01Z",
+   "text": "chore(windows): changelog for 0.47.1"
+  },
+  {
+   "kind": "commit",
+   "repo": "claude-notch",
+   "at": "2026-12-25T13:34:32Z",
+   "text": "site: publish the 0.47.1 changelog"
+  },
+  {
+   "kind": "commit",
+   "repo": "homebrew-tap",
+   "at": "2026-12-25T13:34:09Z",
+   "text": "Update claudenotch cask to v0.47.1"
+  },
+  {
+   "kind": "release",
+   "repo": "claude-notch",
+   "at": "2026-12-25T13:18:15Z",
+   "text": "released v0.47.1"
+  },
   {
    "kind": "merge",
    "repo": "Kozea/Radicale",
@@ -19,48 +61,6 @@
    "repo": "itchyny/gojq",
    "at": "2026-12-24T07:36:04Z",
    "text": "fix delpaths function to report an error without panic after deleting other paths"
-  },
-  {
-   "kind": "merge",
-   "repo": "rhaiscript/rhai",
-   "at": "2026-12-24T04:09:49Z",
-   "text": "Return an empty string when subtracting from an empty string"
-  },
-  {
-   "kind": "merge",
-   "repo": "dathere/qsv",
-   "at": "2026-12-24T02:57:10Z",
-   "text": "fix(split): don't seek past the last record with --chunks on an indexed CSV"
-  },
-  {
-   "kind": "merge",
-   "repo": "go-gitea/gitea",
-   "at": "2026-12-24T00:43:15Z",
-   "text": "fix(cmd): name the admin user create command in the migrate help"
-  },
-  {
-   "kind": "merge",
-   "repo": "FinancePy-Org/FinancePy",
-   "at": "2026-12-23T14:39:12Z",
-   "text": "Price pay-at-hit one-touch options when both rates are negative"
-  },
-  {
-   "kind": "merge",
-   "repo": "Kozea/Radicale",
-   "at": "2026-12-23T05:59:49Z",
-   "text": "item/filter: find all alarms in a VALARM time-range filter"
-  },
-  {
-   "kind": "merge",
-   "repo": "padrino/padrino-framework",
-   "at": "2026-12-22T15:10:36Z",
-   "text": "Round distance_of_time_in_words to the nearest minute"
-  },
-  {
-   "kind": "merge",
-   "repo": "Redocly/redocly-cli",
-   "at": "2026-12-22T13:26:56Z",
-   "text": "docs: document command options that the reference pages leave out"
   }
  ]
 }
