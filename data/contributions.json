@@ -1,6 +1,6 @@
 {
  "user": "rawsun007",
- "generated_at": "2026-12-24T18:51:40Z",
+ "generated_at": "2026-12-25T01:24:19Z",
  "total": 7966,
  "days": [
   {
@@ -1847,6 +1847,11 @@
    "date": "2026-12-24",
    "level": 4,
    "count": 254
+  },
+  {
+   "date": "2026-12-25",
+   "level": 0,
+   "count": 0
   }
  ],
  "current_streak": 4,
@@ -1856,7 +1861,7 @@
   "level": 4,
   "count": 667
  },
- "last_30_days": 1026,
+ "last_30_days": 941,
  "months": [
   {
    "month": "2025-12",
