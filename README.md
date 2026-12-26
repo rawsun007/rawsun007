@@ -107,7 +107,7 @@ Smaller tools, all live, all free to use. Web tools run entirely in your browser
 
 27 published n8n templates with 32,000+ views. My survey report
 generator, built with Jotform and Gemini, has passed 240+ views on its own. I work as an
-[n8n creator](https://n8n.io/creators/rawsun007/) and a Needle content partner.
+[n8n creator](https://n8n.io/creators/rawsun007/).
 
 
 ## `$ stack`
