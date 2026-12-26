@@ -37,7 +37,7 @@ ROWS: list[tuple[str | None, str]] = [
     ("agents", "Claude Code, Codex, Cursor  (human in loop)"),
     ("models", "Claude, Gemini, Grok, DeepSeek, OpenRouter"),
     ("", ""),
-    ("n8n", "30+ templates, 32,000+ uses"),
+    ("n8n", "27 templates, 32,000+ views"),
     ("macos", "ClaudeNotch, Swift + AppKit, Homebrew cask"),
     ("policy", "No upload, no server, no account"),
     ("", ""),
