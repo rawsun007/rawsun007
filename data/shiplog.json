@@ -1,7 +1,13 @@
 {
  "user": "rawsun007",
- "generated_at": "2026-12-25T18:46:20Z",
+ "generated_at": "2026-12-26T01:15:48Z",
  "entries": [
+  {
+   "kind": "merge",
+   "repo": "ical4j/ical4j",
+   "at": "2026-12-26T00:24:44Z",
+   "text": "fix: measure a range of dates in days rather than months"
+  },
   {
    "kind": "commit",
    "repo": "claude-notch",
@@ -55,12 +61,6 @@
    "repo": "rsyslog/rsyslog",
    "at": "2026-12-24T11:49:34Z",
    "text": "doc: use parameter names ommail and mmaitag accept"
-  },
-  {
-   "kind": "merge",
-   "repo": "itchyny/gojq",
-   "at": "2026-12-24T07:36:04Z",
-   "text": "fix delpaths function to report an error without panic after deleting other paths"
   }
  ]
 }
