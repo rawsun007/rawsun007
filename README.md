@@ -36,7 +36,7 @@ Small, fast, shipped in public, with a changelog to prove it.
 
 - **Privacy-first web tools.** Everything runs in the browser. No upload, no server, no account.
 - **macOS apps.** Swift, SwiftUI and AppKit, built for developers who live in the terminal.
-- **AI and no-code automation.** 30+ published n8n templates with 32,000+ uses.
+- **AI and no-code automation.** 27 published n8n templates with 32,000+ views.
 
 > [!NOTE]
 > **Currently freelancing, and looking for an internship or an engineering role at a
@@ -105,7 +105,7 @@ Smaller tools, all live, all free to use. Web tools run entirely in your browser
 
 ## `$ automation`
 
-30+ published templates with 32,000+ template uses across n8n and Needle. My survey report
+27 published n8n templates with 32,000+ views. My survey report
 generator, built with Jotform and Gemini, has passed 240+ views on its own. I work as an
 [n8n creator](https://n8n.io/creators/rawsun007/) and a Needle content partner.
 
