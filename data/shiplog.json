@@ -1,7 +1,13 @@
 {
  "user": "rawsun007",
- "generated_at": "2026-12-26T10:12:23Z",
+ "generated_at": "2026-12-26T17:42:38Z",
  "entries": [
+  {
+   "kind": "merge",
+   "repo": "mrabarnett/mrab-regex",
+   "at": "2026-12-26T17:36:06Z",
+   "text": "Return the right group from findall when there's one visible group"
+  },
   {
    "kind": "merge",
    "repo": "fancy-regex/fancy-regex",
@@ -55,12 +61,6 @@
    "repo": "rhaiscript/rhai",
    "at": "2026-12-24T04:09:49Z",
    "text": "Return an empty string when subtracting from an empty string"
-  },
-  {
-   "kind": "merge",
-   "repo": "dathere/qsv",
-   "at": "2026-12-24T02:57:10Z",
-   "text": "fix(split): don't seek past the last record with --chunks on an indexed CSV"
   }
  ]
 }
