@@ -1,7 +1,13 @@
 {
  "user": "rawsun007",
- "generated_at": "2026-12-27T13:29:52Z",
+ "generated_at": "2026-12-27T19:50:51Z",
  "entries": [
+  {
+   "kind": "merge",
+   "repo": "shenwei356/csvtk",
+   "at": "2026-12-27T15:14:04Z",
+   "text": "write an empty cell in one-column output as \"\""
+  },
   {
    "kind": "commit",
    "repo": "claude-notch",
@@ -55,12 +61,6 @@
    "repo": "uhop/node-re2",
    "at": "2026-12-27T04:43:46Z",
    "text": "Fixed \\b in a character class"
-  },
-  {
-   "kind": "merge",
-   "repo": "mrabarnett/mrab-regex",
-   "at": "2026-12-26T17:36:06Z",
-   "text": "Return the right group from findall when there's one visible group"
   }
  ]
 }
