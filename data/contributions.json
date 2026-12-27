@@ -1,43 +1,8 @@
 {
  "user": "rawsun007",
- "generated_at": "2026-12-26T17:42:34Z",
- "total": 8253,
+ "generated_at": "2026-12-27T05:54:48Z",
+ "total": 8287,
  "days": [
-  {
-   "date": "2025-12-21",
-   "level": 0,
-   "count": 0
-  },
-  {
-   "date": "2025-12-22",
-   "level": 0,
-   "count": 0
-  },
-  {
-   "date": "2025-12-23",
-   "level": 0,
-   "count": 0
-  },
-  {
-   "date": "2025-12-24",
-   "level": 0,
-   "count": 0
-  },
-  {
-   "date": "2025-12-25",
-   "level": 0,
-   "count": 0
-  },
-  {
-   "date": "2025-12-26",
-   "level": 0,
-   "count": 0
-  },
-  {
-   "date": "2025-12-27",
-   "level": 0,
-   "count": 0
-  },
   {
    "date": "2025-12-28",
    "level": 0,
@@ -1556,12 +1521,12 @@
   {
    "date": "2026-10-27",
    "level": 1,
-   "count": 14
+   "count": 12
   },
   {
    "date": "2026-10-28",
    "level": 1,
-   "count": 22
+   "count": 21
   },
   {
    "date": "2026-10-29",
@@ -1857,16 +1822,21 @@
    "date": "2026-12-26",
    "level": 2,
    "count": 44
+  },
+  {
+   "date": "2026-12-27",
+   "level": 1,
+   "count": 37
   }
  ],
- "current_streak": 6,
+ "current_streak": 7,
  "longest_streak": 80,
  "best_day": {
   "date": "2026-11-13",
   "level": 4,
   "count": 667
  },
- "last_30_days": 1228,
+ "last_30_days": 1220,
  "months": [
   {
    "month": "2025-12",
@@ -1910,7 +1880,7 @@
   },
   {
    "month": "2026-10",
-   "count": 1097
+   "count": 1094
   },
   {
    "month": "2026-11",
@@ -1918,7 +1888,7 @@
   },
   {
    "month": "2026-12",
-   "count": 1162
+   "count": 1199
   }
  ]
 }

@@ -1,7 +1,19 @@
 {
  "user": "rawsun007",
- "generated_at": "2026-12-26T17:42:38Z",
+ "generated_at": "2026-12-27T05:54:52Z",
  "entries": [
+  {
+   "kind": "merge",
+   "repo": "dlclark/regexp2",
+   "at": "2026-12-27T04:48:39Z",
+   "text": "RE2 mode: allow a hyphen before a named class"
+  },
+  {
+   "kind": "merge",
+   "repo": "uhop/node-re2",
+   "at": "2026-12-27T04:43:46Z",
+   "text": "Fixed \\b in a character class"
+  },
   {
    "kind": "merge",
    "repo": "mrabarnett/mrab-regex",
@@ -49,18 +61,6 @@
    "repo": "rsyslog/rsyslog",
    "at": "2026-12-24T11:49:34Z",
    "text": "doc: use parameter names ommail and mmaitag accept"
-  },
-  {
-   "kind": "merge",
-   "repo": "itchyny/gojq",
-   "at": "2026-12-24T07:36:04Z",
-   "text": "fix delpaths function to report an error without panic after deleting other paths"
-  },
-  {
-   "kind": "merge",
-   "repo": "rhaiscript/rhai",
-   "at": "2026-12-24T04:09:49Z",
-   "text": "Return an empty string when subtracting from an empty string"
   }
  ]
 }
