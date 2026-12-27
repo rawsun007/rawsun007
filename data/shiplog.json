@@ -1,7 +1,49 @@
 {
  "user": "rawsun007",
- "generated_at": "2026-12-27T05:54:52Z",
+ "generated_at": "2026-12-27T13:29:52Z",
  "entries": [
+  {
+   "kind": "commit",
+   "repo": "claude-notch",
+   "at": "2026-12-27T08:57:12Z",
+   "text": "site: publish the 0.47.2 changelog"
+  },
+  {
+   "kind": "commit",
+   "repo": "homebrew-tap",
+   "at": "2026-12-27T08:55:38Z",
+   "text": "Update claudenotch cask to v0.47.2"
+  },
+  {
+   "kind": "release",
+   "repo": "claude-notch",
+   "at": "2026-12-27T08:40:11Z",
+   "text": "released v0.47.2"
+  },
+  {
+   "kind": "commit",
+   "repo": "claude-notch",
+   "at": "2026-12-27T08:36:26Z",
+   "text": "chore(linux): 0.47.2, to ship with the Mac release"
+  },
+  {
+   "kind": "commit",
+   "repo": "claude-notch",
+   "at": "2026-12-27T08:36:26Z",
+   "text": "docs(about): What's new for 0.47.2"
+  },
+  {
+   "kind": "commit",
+   "repo": "claude-notch",
+   "at": "2026-12-27T08:15:39Z",
+   "text": "test(instructions): subfolders, other repos, and sessions first seen halfway"
+  },
+  {
+   "kind": "commit",
+   "repo": "claude-notch",
+   "at": "2026-12-27T08:15:38Z",
+   "text": "fix(instructions): the long file card follows the same project folder"
+  },
   {
    "kind": "merge",
    "repo": "dlclark/regexp2",
@@ -19,48 +61,6 @@
    "repo": "mrabarnett/mrab-regex",
    "at": "2026-12-26T17:36:06Z",
    "text": "Return the right group from findall when there's one visible group"
-  },
-  {
-   "kind": "merge",
-   "repo": "fancy-regex/fancy-regex",
-   "at": "2026-12-26T07:33:34Z",
-   "text": "Don't exclude text a backref can match from its approximation"
-  },
-  {
-   "kind": "commit",
-   "repo": "rawsun007",
-   "at": "2026-12-26T05:31:19Z",
-   "text": "Drop the Needle partner line, the program has ended"
-  },
-  {
-   "kind": "commit",
-   "repo": "rawsun007",
-   "at": "2026-12-26T05:29:24Z",
-   "text": "Match the info card to the template count on n8n"
-  },
-  {
-   "kind": "commit",
-   "repo": "rawsun007",
-   "at": "2026-12-26T05:29:24Z",
-   "text": "Say 27 n8n templates and count views, not uses"
-  },
-  {
-   "kind": "merge",
-   "repo": "ical4j/ical4j",
-   "at": "2026-12-26T00:24:44Z",
-   "text": "fix: measure a range of dates in days rather than months"
-  },
-  {
-   "kind": "merge",
-   "repo": "Kozea/Radicale",
-   "at": "2026-12-24T17:12:58Z",
-   "text": "item/filter: fix time ranges of all-day recurrences and alarm offsets"
-  },
-  {
-   "kind": "merge",
-   "repo": "rsyslog/rsyslog",
-   "at": "2026-12-24T11:49:34Z",
-   "text": "doc: use parameter names ommail and mmaitag accept"
   }
  ]
 }
