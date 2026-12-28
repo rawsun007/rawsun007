@@ -1,7 +1,13 @@
 {
  "user": "rawsun007",
- "generated_at": "2026-12-27T19:50:51Z",
+ "generated_at": "2026-12-28T01:16:29Z",
  "entries": [
+  {
+   "kind": "merge",
+   "repo": "ical4j/ical4j",
+   "at": "2026-12-27T21:24:31Z",
+   "text": "fix: find distant dates in DAILY rules"
+  },
   {
    "kind": "merge",
    "repo": "shenwei356/csvtk",
@@ -55,12 +61,6 @@
    "repo": "dlclark/regexp2",
    "at": "2026-12-27T04:48:39Z",
    "text": "RE2 mode: allow a hyphen before a named class"
-  },
-  {
-   "kind": "merge",
-   "repo": "uhop/node-re2",
-   "at": "2026-12-27T04:43:46Z",
-   "text": "Fixed \\b in a character class"
   }
  ]
 }
