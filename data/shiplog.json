@@ -1,7 +1,19 @@
 {
  "user": "rawsun007",
- "generated_at": "2026-12-28T01:16:29Z",
+ "generated_at": "2026-12-28T11:44:14Z",
  "entries": [
+  {
+   "kind": "merge",
+   "repo": "keepsuit/php-liquid",
+   "at": "2026-12-28T09:41:38Z",
+   "text": "fix!: iterate hashes as key/value pairs in for, tablerow and render"
+  },
+  {
+   "kind": "merge",
+   "repo": "rayokota/jsonata-python",
+   "at": "2026-12-28T08:29:37Z",
+   "text": "Keep the fraction in the result of the % operator"
+  },
   {
    "kind": "merge",
    "repo": "ical4j/ical4j",
@@ -19,12 +31,6 @@
    "repo": "claude-notch",
    "at": "2026-12-27T08:57:12Z",
    "text": "site: publish the 0.47.2 changelog"
-  },
-  {
-   "kind": "commit",
-   "repo": "homebrew-tap",
-   "at": "2026-12-27T08:55:38Z",
-   "text": "Update claudenotch cask to v0.47.2"
   },
   {
    "kind": "release",
@@ -55,12 +61,6 @@
    "repo": "claude-notch",
    "at": "2026-12-27T08:15:38Z",
    "text": "fix(instructions): the long file card follows the same project folder"
-  },
-  {
-   "kind": "merge",
-   "repo": "dlclark/regexp2",
-   "at": "2026-12-27T04:48:39Z",
-   "text": "RE2 mode: allow a hyphen before a named class"
   }
  ]
 }
