@@ -1,6 +1,6 @@
 {
  "user": "rawsun007",
- "generated_at": "2026-12-28T11:44:14Z",
+ "generated_at": "2026-12-28T22:36:13Z",
  "entries": [
   {
    "kind": "merge",
@@ -27,40 +27,40 @@
    "text": "write an empty cell in one-column output as \"\""
   },
   {
-   "kind": "commit",
-   "repo": "claude-notch",
-   "at": "2026-12-27T08:57:12Z",
-   "text": "site: publish the 0.47.2 changelog"
+   "kind": "merge",
+   "repo": "dlclark/regexp2",
+   "at": "2026-12-27T04:48:39Z",
+   "text": "RE2 mode: allow a hyphen before a named class"
   },
   {
-   "kind": "release",
-   "repo": "claude-notch",
-   "at": "2026-12-27T08:40:11Z",
-   "text": "released v0.47.2"
+   "kind": "merge",
+   "repo": "uhop/node-re2",
+   "at": "2026-12-27T04:43:46Z",
+   "text": "Fixed \\b in a character class"
   },
   {
-   "kind": "commit",
-   "repo": "claude-notch",
-   "at": "2026-12-27T08:36:26Z",
-   "text": "chore(linux): 0.47.2, to ship with the Mac release"
+   "kind": "merge",
+   "repo": "mrabarnett/mrab-regex",
+   "at": "2026-12-26T17:36:06Z",
+   "text": "Return the right group from findall when there's one visible group"
   },
   {
-   "kind": "commit",
-   "repo": "claude-notch",
-   "at": "2026-12-27T08:36:26Z",
-   "text": "docs(about): What's new for 0.47.2"
-  },
-  {
-   "kind": "commit",
-   "repo": "claude-notch",
-   "at": "2026-12-27T08:15:39Z",
-   "text": "test(instructions): subfolders, other repos, and sessions first seen halfway"
+   "kind": "merge",
+   "repo": "fancy-regex/fancy-regex",
+   "at": "2026-12-26T07:33:34Z",
+   "text": "Don't exclude text a backref can match from its approximation"
   },
   {
    "kind": "commit",
-   "repo": "claude-notch",
-   "at": "2026-12-27T08:15:38Z",
-   "text": "fix(instructions): the long file card follows the same project folder"
+   "repo": "rawsun007",
+   "at": "2026-12-26T05:31:19Z",
+   "text": "Drop the Needle partner line, the program has ended"
+  },
+  {
+   "kind": "commit",
+   "repo": "rawsun007",
+   "at": "2026-12-26T05:29:24Z",
+   "text": "Match the info card to the template count on n8n"
   }
  ]
 }
