@@ -1,7 +1,31 @@
 {
  "user": "rawsun007",
- "generated_at": "2026-12-29T07:17:55Z",
+ "generated_at": "2026-12-29T17:20:57Z",
  "entries": [
+  {
+   "kind": "merge",
+   "repo": "lukechampine/uint128",
+   "at": "2026-12-29T14:32:44Z",
+   "text": "detect all overflows in Mul"
+  },
+  {
+   "kind": "merge",
+   "repo": "dromara/dongle",
+   "at": "2026-12-29T12:06:27Z",
+   "text": "fix(base91): decode streams larger than the read buffer"
+  },
+  {
+   "kind": "merge",
+   "repo": "sqids/sqids-php",
+   "at": "2026-12-29T10:28:53Z",
+   "text": "fix: block the leet variants of goo by default"
+  },
+  {
+   "kind": "merge",
+   "repo": "keepsuit/php-liquid",
+   "at": "2026-12-29T09:40:47Z",
+   "text": "feat: support widths in the date filter's directives"
+  },
   {
    "kind": "merge",
    "repo": "keepsuit/php-liquid",
@@ -37,30 +61,6 @@
    "repo": "uhop/node-re2",
    "at": "2026-12-27T04:43:46Z",
    "text": "Fixed \\b in a character class"
-  },
-  {
-   "kind": "merge",
-   "repo": "mrabarnett/mrab-regex",
-   "at": "2026-12-26T17:36:06Z",
-   "text": "Return the right group from findall when there's one visible group"
-  },
-  {
-   "kind": "merge",
-   "repo": "fancy-regex/fancy-regex",
-   "at": "2026-12-26T07:33:34Z",
-   "text": "Don't exclude text a backref can match from its approximation"
-  },
-  {
-   "kind": "merge",
-   "repo": "ical4j/ical4j",
-   "at": "2026-12-26T00:24:44Z",
-   "text": "fix: measure a range of dates in days rather than months"
-  },
-  {
-   "kind": "merge",
-   "repo": "Kozea/Radicale",
-   "at": "2026-12-24T17:12:58Z",
-   "text": "item/filter: fix time ranges of all-day recurrences and alarm offsets"
   }
  ]
 }
