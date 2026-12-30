@@ -1,7 +1,13 @@
 {
  "user": "rawsun007",
- "generated_at": "2026-12-30T17:05:29Z",
+ "generated_at": "2026-12-30T23:42:13Z",
  "entries": [
+  {
+   "kind": "merge",
+   "repo": "rayokota/jsonata-python",
+   "at": "2026-12-30T18:35:07Z",
+   "text": "Convert strings in $number like the reference implementation"
+  },
   {
    "kind": "merge",
    "repo": "NikolaLohinski/gonja",
@@ -55,12 +61,6 @@
    "repo": "sqids/sqids-php",
    "at": "2026-12-29T10:28:53Z",
    "text": "fix: block the leet variants of goo by default"
-  },
-  {
-   "kind": "merge",
-   "repo": "keepsuit/php-liquid",
-   "at": "2026-12-29T09:40:47Z",
-   "text": "feat: support widths in the date filter's directives"
   }
  ]
 }
