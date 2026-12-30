@@ -1,7 +1,31 @@
 {
  "user": "rawsun007",
- "generated_at": "2026-12-29T17:20:57Z",
+ "generated_at": "2026-12-30T06:41:52Z",
  "entries": [
+  {
+   "kind": "commit",
+   "repo": "claude-notch",
+   "at": "2026-12-30T05:24:04Z",
+   "text": "site: publish the Windows 0.47.2 changelog"
+  },
+  {
+   "kind": "release",
+   "repo": "claude-notch",
+   "at": "2026-12-30T05:23:14Z",
+   "text": "released windows-v0.47.2"
+  },
+  {
+   "kind": "commit",
+   "repo": "claude-notch",
+   "at": "2026-12-30T05:20:28Z",
+   "text": "docs(windows): the install link gives 0.47.2"
+  },
+  {
+   "kind": "commit",
+   "repo": "claude-notch",
+   "at": "2026-12-30T05:20:28Z",
+   "text": "chore(windows): changelog for 0.47.2"
+  },
   {
    "kind": "merge",
    "repo": "lukechampine/uint128",
@@ -37,30 +61,6 @@
    "repo": "rayokota/jsonata-python",
    "at": "2026-12-28T08:29:37Z",
    "text": "Keep the fraction in the result of the % operator"
-  },
-  {
-   "kind": "merge",
-   "repo": "ical4j/ical4j",
-   "at": "2026-12-27T21:24:31Z",
-   "text": "fix: find distant dates in DAILY rules"
-  },
-  {
-   "kind": "merge",
-   "repo": "shenwei356/csvtk",
-   "at": "2026-12-27T15:14:04Z",
-   "text": "write an empty cell in one-column output as \"\""
-  },
-  {
-   "kind": "merge",
-   "repo": "dlclark/regexp2",
-   "at": "2026-12-27T04:48:39Z",
-   "text": "RE2 mode: allow a hyphen before a named class"
-  },
-  {
-   "kind": "merge",
-   "repo": "uhop/node-re2",
-   "at": "2026-12-27T04:43:46Z",
-   "text": "Fixed \\b in a character class"
   }
  ]
 }
