@@ -1,7 +1,19 @@
 {
  "user": "rawsun007",
- "generated_at": "2026-12-30T06:41:52Z",
+ "generated_at": "2026-12-30T17:05:29Z",
  "entries": [
+  {
+   "kind": "merge",
+   "repo": "NikolaLohinski/gonja",
+   "at": "2026-12-30T15:43:53Z",
+   "text": "fix: escape reserved characters in the urlencode filter"
+  },
+  {
+   "kind": "merge",
+   "repo": "mlocati/spf-lib",
+   "at": "2026-12-30T09:43:33Z",
+   "text": "Use the exp modifier when it comes after other modifiers"
+  },
   {
    "kind": "commit",
    "repo": "claude-notch",
@@ -49,18 +61,6 @@
    "repo": "keepsuit/php-liquid",
    "at": "2026-12-29T09:40:47Z",
    "text": "feat: support widths in the date filter's directives"
-  },
-  {
-   "kind": "merge",
-   "repo": "keepsuit/php-liquid",
-   "at": "2026-12-28T09:41:38Z",
-   "text": "fix!: iterate hashes as key/value pairs in for, tablerow and render"
-  },
-  {
-   "kind": "merge",
-   "repo": "rayokota/jsonata-python",
-   "at": "2026-12-28T08:29:37Z",
-   "text": "Keep the fraction in the result of the % operator"
   }
  ]
 }
