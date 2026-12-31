@@ -1,7 +1,13 @@
 {
  "user": "rawsun007",
- "generated_at": "2026-12-31T17:17:15Z",
+ "generated_at": "2026-12-31T23:40:47Z",
  "entries": [
+  {
+   "kind": "merge",
+   "repo": "johnkerl/miller",
+   "at": "2026-12-31T22:42:56Z",
+   "text": "Accept empty input in `regextract` and `regextract_or_else`"
+  },
   {
    "kind": "merge",
    "repo": "woodsbury/decimal128",
@@ -55,12 +61,6 @@
    "repo": "keepsuit/php-liquid",
    "at": "2026-12-28T09:41:38Z",
    "text": "fix!: iterate hashes as key/value pairs in for, tablerow and render"
-  },
-  {
-   "kind": "merge",
-   "repo": "rayokota/jsonata-python",
-   "at": "2026-12-28T08:29:37Z",
-   "text": "Keep the fraction in the result of the % operator"
   }
  ]
 }
