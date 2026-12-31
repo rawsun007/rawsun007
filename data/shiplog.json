@@ -1,7 +1,13 @@
 {
  "user": "rawsun007",
- "generated_at": "2026-12-31T06:38:25Z",
+ "generated_at": "2026-12-31T17:17:15Z",
  "entries": [
+  {
+   "kind": "merge",
+   "repo": "woodsbury/decimal128",
+   "at": "2026-12-31T10:01:10Z",
+   "text": "fix range of binary exponential function"
+  },
   {
    "kind": "merge",
    "repo": "rayokota/jsonata-python",
@@ -55,12 +61,6 @@
    "repo": "rayokota/jsonata-python",
    "at": "2026-12-28T08:29:37Z",
    "text": "Keep the fraction in the result of the % operator"
-  },
-  {
-   "kind": "merge",
-   "repo": "ical4j/ical4j",
-   "at": "2026-12-27T21:24:31Z",
-   "text": "fix: find distant dates in DAILY rules"
   }
  ]
 }
