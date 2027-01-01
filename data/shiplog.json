@@ -1,7 +1,31 @@
 {
  "user": "rawsun007",
- "generated_at": "2026-12-31T23:40:47Z",
+ "generated_at": "2027-01-01T17:32:21Z",
  "entries": [
+  {
+   "kind": "merge",
+   "repo": "lukechampine/uint128",
+   "at": "2027-01-01T17:10:25Z",
+   "text": "reject trailing text in FromString and UnmarshalText"
+  },
+  {
+   "kind": "merge",
+   "repo": "ellite/Wallos",
+   "at": "2027-01-01T16:14:45Z",
+   "text": "fix(api): leave payments before the start date out of the costs"
+  },
+  {
+   "kind": "merge",
+   "repo": "Intervention/image",
+   "at": "2027-01-01T10:21:16Z",
+   "text": "Keep color counts in Palette::filter() and Palette::map()"
+  },
+  {
+   "kind": "merge",
+   "repo": "leeoniya/uDSV",
+   "at": "2027-01-01T09:51:36Z",
+   "text": "use custom parse and repl in typedArrs/typedCols with all-string columns"
+  },
   {
    "kind": "merge",
    "repo": "johnkerl/miller",
@@ -37,30 +61,6 @@
    "repo": "lukechampine/uint128",
    "at": "2026-12-29T14:32:44Z",
    "text": "detect all overflows in Mul"
-  },
-  {
-   "kind": "merge",
-   "repo": "dromara/dongle",
-   "at": "2026-12-29T12:06:27Z",
-   "text": "fix(base91): decode streams larger than the read buffer"
-  },
-  {
-   "kind": "merge",
-   "repo": "sqids/sqids-php",
-   "at": "2026-12-29T10:28:53Z",
-   "text": "fix: block the leet variants of goo by default"
-  },
-  {
-   "kind": "merge",
-   "repo": "keepsuit/php-liquid",
-   "at": "2026-12-29T09:40:47Z",
-   "text": "feat: support widths in the date filter's directives"
-  },
-  {
-   "kind": "merge",
-   "repo": "keepsuit/php-liquid",
-   "at": "2026-12-28T09:41:38Z",
-   "text": "fix!: iterate hashes as key/value pairs in for, tablerow and render"
   }
  ]
 }
