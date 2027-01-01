@@ -1,7 +1,13 @@
 {
  "user": "rawsun007",
- "generated_at": "2027-01-01T17:32:21Z",
+ "generated_at": "2027-01-01T23:47:54Z",
  "entries": [
+  {
+   "kind": "merge",
+   "repo": "ArthurSonzogni/FTXUI",
+   "at": "2027-01-01T19:20:20Z",
+   "text": "fix(dom): fill the tips of narrow block ellipses"
+  },
   {
    "kind": "merge",
    "repo": "lukechampine/uint128",
@@ -55,12 +61,6 @@
    "repo": "mlocati/spf-lib",
    "at": "2026-12-30T09:43:33Z",
    "text": "Use the exp modifier when it comes after other modifiers"
-  },
-  {
-   "kind": "merge",
-   "repo": "lukechampine/uint128",
-   "at": "2026-12-29T14:32:44Z",
-   "text": "detect all overflows in Mul"
   }
  ]
 }
